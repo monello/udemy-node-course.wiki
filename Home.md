@@ -2,7 +2,7 @@ Welcome to the udemy-node-course wiki!
 
 # Resources
 
-> https://github.com/monello/udemy-node-course/commit/f63d8d8a12efa363689cd786f6cbb3cbc247145a
+> [chore: install slugify and nodemon packages](https://github.com/monello/udemy-node-course/commit/f63d8d8a12efa363689cd786f6cbb3cbc247145a)
 
 ### Slugify 
 This package will be used to shorten complex URLS
